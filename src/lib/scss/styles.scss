@@ -1,0 +1,27 @@
+@use "null.scss" as *;
+
+:root {
+	--color-bg-primary: #ffedd8ff; /* Фон страницы */
+	--color-bg-secondary: #f3d5b5ff; /* Фон карточек / секций */
+	--color-surface-muted: #e7bc91ff; /* Разделители, бордеры, вторичный фон */
+	--color-accent-primary: #d4a276ff; /* Основной акцент (кнопки, ссылки) */
+	--color-accent-secondary: #bc8a5fff; /* Hover / активные элементы */
+	--color-text-muted: #a47148ff; /* Текст вторичный */
+	--color-text-primary: #8b5e34ff; /* Текст основной */
+	--color-text-heading: #6f4518ff; /* Заголовки */
+	--color-text-strong: #603808ff; /* Очень тёмный текст */
+	--color-text-inverse: #583101ff; /* Максимальный контраст (иконки, активные состояния) */
+}
+
+html {
+	// @include adaptiveValue("font-size", 24, 16, 2560, 1260, 1);
+	@include adaptiveValue("font-size", 20, 16, 2560, 1260, 1);
+}
+
+body {
+	font-family: "Bitter", sans-serif;
+	// overflow: hidden;
+	font-size: rem(16);
+	background-color: var(--color-bg-primary);
+}
+
